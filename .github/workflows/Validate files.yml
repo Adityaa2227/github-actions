@@ -1,4 +1,4 @@
-name: Validate Files
+name: Validate Files and code
 on: 
     workflow_run:
         workflows: [First Workflow]

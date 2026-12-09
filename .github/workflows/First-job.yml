@@ -9,3 +9,5 @@ jobs:
         run: echo "Welcome to github actions"
       - name: bye
         run: echo "bye from  github actions"
+      - name: fail
+        run: exit 1
