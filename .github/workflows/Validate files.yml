@@ -1,5 +1,9 @@
 name: Validate Files
-on: push 
+on: 
+    workflow_run:
+        workflows: [First Workflow]
+        types:
+            - completed 
 jobs:
     Validate-html:
         runs-on: ubuntu-latest
