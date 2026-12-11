@@ -1,0 +1,40 @@
+name: "pull request workflow with npm build"
+on:
+    push:
+    pull_request:
+        branches: //sepcific brnaches per he agar sab per krna hai to ye line remove krdo 
+            - main
+            - dev
+            - qa
+
+jobs:
+    first-job:
+        runs-on: ubuntu-latest
+        steps:
+             - name: checkout
+               uses: actions/checkout@v4
+
+             - name: setup node
+               uses: actions/setup-node@v4
+               with:
+                node-version: 24
+                cache: npm
+
+             - name: install dependency
+               run: npm ci
+
+             - name: run eslint
+               run: npm run lint
+
+             - name: run testcases
+               run: npm test 
+
+             - name: make react build
+               run: npm run build
+
+             - name: upload build artifact
+               uses: actions/upload-artifact@v4
+               with:
+                name: react-build
+                path: dist/
+                retention-days: 7
