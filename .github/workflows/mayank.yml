@@ -3,7 +3,7 @@ name: "aapka priye mayank"
 
 on:
   workflow_run:
-    workflows: ["priyanka"]
+    workflows: [Priyanka ka pehla workflow]
     types:
       - completed
 
