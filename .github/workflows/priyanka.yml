@@ -16,7 +16,7 @@ jobs:
        run: echo "priyanka"
 
   Bye_priynka:
-   needs: [Hi_priyanka]
+   
    runs-on: ubuntu-latest
    steps:
      - name: bye
