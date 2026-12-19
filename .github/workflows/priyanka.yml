@@ -13,6 +13,15 @@ jobs:
 
      - name: priyanka
        run: echo "priyanka"
+
+  Bye_priynka:
+   runs-on: ubuntu-latest
+   steps:
+     - name: bye
+       run: echo "bye"
+
+     - name: priyanka
+       run: echo "priyanka"
  
 
   
