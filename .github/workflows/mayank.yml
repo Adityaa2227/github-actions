@@ -1,15 +1,17 @@
-name: aapka priye  mayank
-on:
-    workflow_run:
-        workflows: [priyanka]
-        types: completed
 
+name: "aapka priye mayank"
+
+on:
+  workflow_run:
+    workflows: ["priyanka"]
+    types:
+      - completed
 
 jobs:
-    hello:
-      if: ${{github.event.workflow_run.conclusion=='success'}}
-      runs-on: unubuntu-latest
+  hello:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
 
-      steps:
-          - name: hii mayanak
-            run: echo "hi priyanka this is mayank"
+    steps:
+      - name: hii mayank
+        run: echo "hi priyanka this is mayank"
