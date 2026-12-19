@@ -9,9 +9,16 @@ on:
 
 jobs:
   hello:
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    # if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
 
     steps:
       - name: hii mayank
         run: echo "hi priyanka this is mayank"
+  bye:
+    # if: ${{ github.event.workflow_run.conclusion == 'failure' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: hii mayank
+        run: echo "bye priyanka from mayank"
