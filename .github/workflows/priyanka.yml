@@ -20,7 +20,7 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: bye
-       run: echo "bye"
+       run: exit 1
 
      - name: priyanka
        run: echo "priyanka"
